@@ -1,7 +1,7 @@
 # React Native + TypeScript Mobile App
 
 Mobil sağlık uygulaması için **React Native + Expo + TypeScript** ile geliştirilmiş **responsive arayüz**.  
-> Not: Bu repo **yalnızca UI** içerir; backend entegrasyonu yoktur.
+> Not: Bu repo **yalnızca UI** içerir; backend entegrasyonu geliştirilmektedir.
 
 ## ✨ Özellikler
 - ⚡ **Expo + TypeScript** yapısı  
